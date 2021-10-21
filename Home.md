@@ -4,5 +4,62 @@ The CodingTool is a GUI developed by Hadas and Ido Abraham supervised by Omer Sa
 
 The GUI of the tool was developed with PyQt5, PySide2.
 
+# Running The App
 
+First, install python 3.8.6. This is the version best compatible with some of the other libraries we use.
+
+Install the following:
+
+* PyQt5
+* PySide2
+* scipy
+* Pillow (PyPI)
+* matplotlib
+* edlib
+****to me check on another computer what need to be installed
+
+Then run the app:
+
+    python main.py
+or
+
+    python3 main.py
+
+notice: the project needs to be saved or run on a path without spaces
 # Project Hierarchy
+
+* 📂algorithms 
+> * 🐍 deletions_reconstruction.py
+> * 🐍 insertions_reconstruction.py
+> * 🐍 knuth.py
+> * 🐍 ShiftedVTCode.py
+> * 🐍 test_encoder_decoder.py
+> * 🐍 test_insertion_deletion.py
+> * 🐍 utils.py
+> * 📂clustering-correcting-codes-master
+> > * ▶️ main.exe 
+* 🐍 main.py
+* 🐍 ui_main.py
+* 🐍 ui_splash_screen.py
+* 🐍 resource_rc.py
+* 📄 ui_main.ui
+* 📄 splash_screen.ui
+* 📄 resources.qrc
+* 📄 colors.txt
+* 📄 decoding_results_after_clustring.txt
+* 📄 results_after_decoding.txt
+* 📄 results_after_encoding.txt
+* 📄 results_before_encoding.txt
+* 📄 status_after_errors_simulations.txt
+* 📄 status_after_fix_errors.txt
+* 📄 status_to_fix_errors_output.txt
+* 📄 test_file_updated.txt
+* 🖼️ info2.png
+* 🖼️ note4.png
+* 🖼️ note5.png
+
+notice: 
+
+*The project provides test and output results files example for the CCC algorithm
+
+*The project includes all *.cpp files to support the CCC algorithm 

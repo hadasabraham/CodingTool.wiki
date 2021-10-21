@@ -25,7 +25,7 @@ or
 
     python3 main.py
 
-notice: the project needs to be saved or run on a path without spaces
+**Notice**: the project needs to be saved or run on a path **without spaces**
 # Project Hierarchy
 
 * 📂algorithms 
@@ -58,8 +58,8 @@ notice: the project needs to be saved or run on a path without spaces
 * 🖼️ note4.png
 * 🖼️ note5.png
 
-notice: 
+**Notice:**
 
-*The project provides test and output results files example for the CCC algorithm
-
-*The project includes all *.cpp files to support the CCC algorithm 
+* The algorithms folder includes all the necessary files to support the 3 algorithms in the project (from their repo)
+* The project provides test and output results files example for the CCC algorithm
+* The rest of the files are python code files of the app, and a .ui file compatible with Qt Designer.

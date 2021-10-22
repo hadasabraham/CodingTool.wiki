@@ -53,7 +53,7 @@ insert a **text to decode**, make sure your text corresponds to the sigma length
  
 ![](https://github.com/hadasabraham/CodingTool/blob/main/pict/bck8.png)
 
-Eventually, when all parameters are set, simply click on the **encode button**
+Eventually, when all parameters are set, simply click on the **decode button**
 
 ![](https://github.com/hadasabraham/CodingTool/blob/main/pict/bck9.png)
 

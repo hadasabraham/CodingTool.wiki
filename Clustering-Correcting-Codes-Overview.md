@@ -50,7 +50,7 @@ Eventually, simply click on the **encode button**
 
 there are 6 output files:
 
-**results_before_encoding.txt **- the strands before the encoding algorithm (sorted by the index of the strand).
+**results_before_encoding.txt** - the strands before the encoding algorithm (sorted by the index of the strand).
 
 **results_after_encoding.txt** - the strands after the encoding algorithm (sorted by the index of the strand).
 
@@ -60,7 +60,7 @@ there are 6 output files:
 
 **status_after_fix_errors.txt** - the clusters situation after we've performed the identification algorithim and the error correction algorithm.
 
-status_to_fix_errors_output.txt - the majority vector from each cluster. (we go through all the vectors in a cluster, bit by bit, and we create a majority vector whose bits are the most common bits from all the vectors in the cluster) e.g :
+**status_to_fix_errors_output.txt** - the majority vector from each cluster. (we go through all the vectors in a cluster, bit by bit, and we create a majority vector whose bits are the most common bits from all the vectors in the cluster) e.g :
 
 cluster 1 1000, 1011, 1000
 

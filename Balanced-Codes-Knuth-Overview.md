@@ -41,7 +41,7 @@ An incorrect input will raise an error msg window.
 
 ### Input
 
-To set ** the sigma length** value and the **encoded-word length**, simply type the desired values in the corresponding text boxes.
+To set **the sigma length** value and the **encoded-word length**, simply type the desired values in the corresponding text boxes.
 
 For your convenience, each text box has two arrow buttons that increase the value set in it by 1.
 

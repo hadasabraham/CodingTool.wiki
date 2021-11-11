@@ -17,11 +17,11 @@ For your convenience, each text box has two arrow buttons that increase the valu
 
 insert a **text to encode**, make sure your text corresponds to the sigma length rule
  
-![](https://github.com/hadasabraham/CodingTool/blob/main/pict/bck4.png)
+![](https://github.com/hadasabraham/CodingTool/blob/main/pict/bck3.png)
 
 Eventually, when all parameters are set, simply click on the **encode button**
 
-![](https://github.com/hadasabraham/CodingTool/blob/main/pict/bck3.png)
+![](https://github.com/hadasabraham/CodingTool/blob/main/pict/bck4.png)
 
 ### Output
 

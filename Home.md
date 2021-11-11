@@ -12,11 +12,6 @@ Install the following:
 
 * PyQt5
 * PySide2
-* scipy
-* Pillow (PyPI)
-* matplotlib
-* edlib
-****to me check on another computer what need to be installed
 
 Then run the app:
 

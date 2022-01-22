@@ -1,9 +1,12 @@
 # How To Add New Algorithm To The Tool
 
-### here are some requirements for every algorithm implementation in order to add it to the coding tool: 
-1. don't do prints in your code - but raise an exception so the tool could catch and handle accordingly
-2. write a function to validate the inputs value of the algorithm, encoding and decoding, this is the structure the coding tool is built on and it creates consistency for all the algorithms.
-3. if the input validation fail open a msg_error window so the user could change the values.
+### requirements for the algorithm implementation
+
+here are some requirements for every algorithm implementation in order to add it to the coding tool:
+
+1. Don't do prints in your code - but raise an exception so the tool could catch and handle accordingly
+2. Write a function to validate the inputs value of the algorithm, encoding and decoding, this is the structure the coding tool is built on and it creates consistency for all the algorithms.
+3. If the input validation fail open a msg_error window so the user could change the values.
 example of validation function: 
 
 def input_validation_decode_SVTC(self):
@@ -22,19 +25,22 @@ def input_validation_decode_SVTC(self):
                 self.runSVTCdecode()`
 
 
-4. after finish levels 2&3, write the run function of the decoding or encoding
+4. After finish levels 2&3, write the run function of the decoding or encoding
 5. keep the names of the functions and values consistent for example : 
    " input_validstion_encode_<algorithm name> "
    " run<algorithm name>encode "
 
 
-### here are some instructions in order to add algorithm to the coding tool:
-1. add new tab for the algorithm in the file ui_main , a convenient way is to do this on QT designer  
+### Adding algorithm to the coding tool:
+
+here are some instructions in order to add algorithm to the coding tool:
+
+1. Add new tab for the algorithm in the file ui_main , a convenient way is to do this on QT designer,  
 design the tab according to the algorithm requirements and always keep in mind that it need to be user friendly. the algorithms that are already there supplys multiple tab designs /
-2. every object in the gui has a unique name, it is necessary in order to connect those object with the algorithm in python- so name every object 
-3. add to every algorithm tab link to its git-repo and a link to the wiki-repo (how-to guide)
-4. continue to 3 - write a new wiki page to the algorithm to explain the users how to use the new algorithm in the tool. any picture you need to add in order to write the how to guide, upload to the **pict** directory. 
-5. after finishing/ updating the ui_main.ui ,generate a .py file from it. in order to do this just write the following line : 
+2. Every object in the gui has a unique name, it is necessary in order to connect those object with the algorithm in python- so name every object 
+3. Add to every algorithm tab link to its git-repo and a link to the wiki-repo (how-to guide)
+4. Continue to 3 - write a new wiki page to the algorithm to explain the users how to use the new algorithm in the tool. any picture you need to add in order to write the how to guide, upload to the **pict** directory. 
+5. After finishing/ updating the ui_main.ui ,generate a .py file from it. in order to do this just write the following line : 
 
         `pyside2-uic ui_main.ui -o ui_main.py`
  
